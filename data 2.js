@@ -1,63 +1,19 @@
-/* عدّل هذا الملف فقط لإضافة الصور والمنتجات.
-   مسار الصورة مثال: "images/hero.webp" (اتركه فارغاً إن لم تتوفر). */
+/* مسار الصورة مثال: "images/hero.webp" (اتركه فارغاً إن لم تتوفر). */
 const DATA = {
-  hero: "",
-  gallery: ["", "", "", "", ""],
+  hero: "images/gallery-cups.webp",
+  gallery: ["images/hero.webp", "", "", "", ""],
   // ترتيب الأقسام في الموقع
   categories: ["V60", "Drinks", "Sweet", "Coffee", "Non-Coffee"],
-  // price: رقم بالريال، أو null إذا لم يتأكد السعر (priceOptions تحفظ الأسعار المحتملة ولا تظهر للزوار)
-  // description و image اختياريان. ضع صوراً حقيقية من الكوفي فقط.
-  products: [
-    // ───── V60 ─────
-    { name: "إثيوبي", category: "V60", price: 15, description: "", image: "" },
-    { name: "كولمبي", category: "V60", price: 15, description: "", image: "" },
-    { name: "سعودي", category: "V60", price: 18, description: "", image: "" },
-    { name: "يمني", category: "V60", price: 18, description: "", image: "" },
-    { name: "كولمبي عنب", category: "V60", price: 18, description: "", image: "" },
-    { name: "إندونيسي خوخ", category: "V60", price: 18, description: "", image: "" },
-
-    // ───── Drinks ─────
-    { name: "اسبريسو", category: "Drinks", price: 10, description: "", image: "" },
-    { name: "اسبريسو فاخر", category: "Drinks", price: 15, description: "", image: "" },
-    { name: "أفريدو", category: "Drinks", price: 11, description: "", image: "" },
-    { name: "أفريدو فاخر", category: "Drinks", price: 16, description: "", image: "" },
-    { name: "أمريكانو", category: "Drinks", price: 12, description: "", image: "" },
-    { name: "أمريكانو فوم", category: "Drinks", price: 14, description: "", image: "" },
-    { name: "فلات وايت", category: "Drinks", price: 13, description: "", image: "" },
-    { name: "كابتشينو", category: "Drinks", price: 14, description: "", image: "" },
-    { name: "لاتية", category: "Drinks", price: 14, description: "", image: "" },
-    { name: "سبانش لاتية", category: "Drinks", price: 16, description: "", image: "" },
-    { name: "ماتشا كلاسيك", category: "Drinks", price: 16, description: "", image: "" },
-    { name: "ماتشا الايا", category: "Drinks", price: 18, description: "", image: "" },
-    { name: "ماتشا ستروبري", category: "Drinks", price: 18, description: "", image: "" },
-    { name: "كركدية الايا", category: "Drinks", price: 12, description: "", image: "" },
-
-    // ───── Sweet ─────
-    { name: "كوكيز", category: "Sweet", price: 10, description: "", image: "" },
-    { name: "تشوروز تشوكلت", category: "Sweet", price: 10, description: "", image: "" },
-    { name: "تشوروز كيندر", category: "Sweet", price: 10, description: "", image: "" },
-    { name: "تشوروز مكس", category: "Sweet", price: 12, description: "", image: "" },
-    { name: "تشيز كيك بلوبيري", category: "Sweet", price: 22, description: "", image: "" },
-    { name: "بودينق", category: "Sweet", price: 20, description: "", image: "" },
-
-    // ───── Coffee ─────
-    { name: "إسبريسو", category: "Coffee", price: 10, description: "", image: "" },
-    { name: "إسبريسو فاخر", category: "Coffee", price: 15, description: "", image: "" },
-    { name: "افوجاتو", category: "Coffee", price: 11, description: "", image: "" },
-    { name: "افوجاتو فاخر", category: "Coffee", price: 16, description: "", image: "" },
-    { name: "أمريكانو", category: "Coffee", price: 14, description: "", image: "" },
-    { name: "فلات وايت", category: "Coffee", price: 13, description: "", image: "" },
-    { name: "كورتادو", category: "Coffee", price: 13, description: "", image: "" },
-    { name: "كابتشينو", category: "Coffee", price: 14, description: "", image: "" },
-    { name: "لاتيه", category: "Coffee", price: 14, description: "", image: "" },
-    { name: "Spanish لاتيه", category: "Coffee", price: 16, description: "", image: "" },
-
-    // ───── Non-Coffee ─────
-    { name: "ماتشا كلاسيك", category: "Non-Coffee", price: null, priceOptions: [14, 16], description: "", image: "" },
-    { name: "ماتشا فراولة", category: "Non-Coffee", price: 16, description: "", image: "" },
-    { name: "كركديه", category: "Non-Coffee", price: 14, description: "", image: "" },
-    { name: "كركديه الايا", category: "Non-Coffee", price: 16, description: "", image: "" },
-    { name: "باشن فروت", category: "Non-Coffee", price: 14, description: "", image: "" },
-    { name: "شاهي", category: "Non-Coffee", price: 5, description: "", image: "" },
-  ]
+  products: []
 };
+
+// المنتجات: [الاسم، السعر] لكل قسم
+Object.entries({
+  "V60": [["إثيوبي",15],["كولمبي",15],["سعودي",18],["يمني",18],["كولمبي عنب",18],["إندونيسي خوخ",18]],
+  "Drinks": [["اسبريسو",10],["اسبريسو فاخر",15],["أفريدو",11],["أفريدو فاخر",16],["أمريكانو",12],["أمريكانو فوم",14],["فلات وايت",13],["كابتشينو",14],["لاتية",14],["سبانش لاتية",16],["ماتشا كلاسيك",16],["ماتشا الايا",18],["ماتشا ستروبري",18],["كركدية الايا",12]],
+  "Sweet": [["كوكيز",10],["تشوروز تشوكلت",10],["تشوروز كيندر",10],["تشوروز مكس",12],["تشيز كيك بلوبيري",22],["بودينق",20]],
+  "Coffee": [["إسبريسو",10],["إسبريسو فاخر",15],["افوجاتو",11],["افوجاتو فاخر",16],["أمريكانو",14],["فلات وايت",13],["كورتادو",13],["كابتشينو",14],["لاتيه",14],["Spanish لاتيه",16]],
+  "Non-Coffee": [["ماتشا كلاسيك",null],["ماتشا فراولة",16],["كركديه",14],["كركديه الايا",16],["باشن فروت",14],["شاهي",5]]
+}).forEach(([category, list]) => list.forEach(([name, price]) =>
+  DATA.products.push({ name, category, price, description: "", image: "" })));
+// ماتشا كلاسيك (Non-Coffee): السعر 14 أو 16، ينتظر التأكيد
